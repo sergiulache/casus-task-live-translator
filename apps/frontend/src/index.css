@@ -1,1 +1,25 @@
 @import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-ui: "Inter", sans-serif;
+    --font-heading: "Playfair Display", serif;
+    --font-body: "Crimson Pro", serif;
+    --font-mono: "JetBrains Mono", monospace;
+
+    --color-canvas: #f7f7f5;
+    --color-surface: #ffffff;
+    --color-accent: #ea580c;
+    --color-accent-hover: #c2410c;
+    --color-text-primary: #0f172a;
+    --color-text-body: #1e293b;
+    --color-text-muted: #94a3b8;
+    --color-border: #cbd5e1;
+  }
+
+  body {
+    background-color: var(--color-canvas);
+    color: var(--color-text-primary);
+    font-family: var(--font-ui);
+  }
+}
